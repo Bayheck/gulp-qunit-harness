@@ -21,25 +21,21 @@
     "access": "public"
   },
   "scripts": {
-    "build": "gulp build",
-    "publish-please": "publish-please",
-    "prepublish": "publish-please guard"
+    "build": "gulp build"
   },
   "dependencies": {
     "@devexpress/qunit-harness": "^1.5.1",
-    "babel-runtime": "^5.8.20",
     "promise": "^7.0.4",
     "through2": "^2.0.0"
   },
   "devDependencies": {
-    "@testcafe/publish-please": "^5.6.0",
-    "babel-eslint": "^4.0.5",
-    "del": "^1.2.1",
-    "gulp": "^3.9.0",
-    "gulp-babel": "^5.2.0",
-    "gulp-eslint": "^1.0.0"
-  },
-  "overrides": {
-    "graceful-fs": "^4.2.11"
+    "@babel/core": "^7.29.20",
+    "@babel/plugin-transform-modules-commonjs": "^7.29.17",
+    "babel-plugin-add-module-exports": "^1.0.4",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "gulp": "^5.0.1",
+    "gulp-babel": "^8.1.0",
+    "gulp-eslint-new": "^2.6.2"
   }
 }
