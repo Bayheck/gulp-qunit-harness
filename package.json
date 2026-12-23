@@ -1,6 +1,6 @@
 {
   "name": "@devexpress/gulp-qunit-harness",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Gulp plugin for running qunit tests on a local machine and in the SauceLabs environment.",
   "homepage": "https://github.com/DevExpress/gulp-qunit-harness",
   "bugs": "https://github.com/DevExpress/gulp-qunit-harness/issues",
@@ -24,7 +24,7 @@
     "build": "gulp build"
   },
   "dependencies": {
-    "@devexpress/qunit-harness": "^1.5.1",
+    "@devexpress/qunit-harness": "^1.5.3",
     "promise": "^7.0.4",
     "through2": "^2.0.0"
   },
